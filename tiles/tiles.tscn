@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cajvq6rfv5yn7"]
+
+[ext_resource type="TileSet" uid="uid://kdq8h4gqp02c" path="res://tiles/new_tile_set.tres" id="1_bh13l"]
+
+[node name="TileMapLayer" type="TileMapLayer"]
+tile_set = ExtResource("1_bh13l")
